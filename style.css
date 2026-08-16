@@ -1,0 +1,51 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #90323d;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0;
+}
+
+.card {
+    border: none;
+    border-radius: 16px;
+    width: 100%;
+    max-width: 500px;
+}
+
+.card {
+box-shadow: 0 10px 30px #5e0b15 !important;
+}
+
+.card-body h2, .card-body .form-label {
+    text-align: center;
+}
+
+.form-label {
+    font-weight: 500;
+    color: #333;
+}
+
+/* Vermelho forte substituindo o azul padrão do Bootstrap */
+.btn-primary {
+    background-color: #5e0b15;
+    border-color: #681010;
+    border-radius: 8px;
+    font-weight: 600;
+}
+
+.btn-primary:hover {
+    background-color: #a93226;
+    border-color: #a93226;
+}
+
+.form-control:focus, .form-select:focus {
+    border-color: #c0392b;
+    box-shadow: 0 0 0 0.25rem rgba(192, 57, 43, 0.25);
+}
+
+.text-danger {
+    color: #c0392b !important;
+}
